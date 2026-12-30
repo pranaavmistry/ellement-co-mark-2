@@ -23,6 +23,8 @@ There is nothing to build or install. An internet connection is needed for the f
 
 ## Before launch
 
+- Remove the `noindex` tag at the top of `index.html`, which keeps this test site out of Google.
+
 - Confirm the hand photos can be used publicly.
 - Check the gel shade colours, which are estimates.
 - Check the 10 ml gel bottle, which was modelled on photos of the 5.5 ml one.
