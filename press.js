@@ -1,7 +1,7 @@
 /* Press-ons in two real photos sent by the owner. Each design was wrapped round the curve of the real nail and keeps the real reflections, so here we only lay the finished fingertips back into the photo. */
 const SW=1920,SH=1080,I=4,Q=2; /* I: stay clear of the neighbour in the strip. Q: fingertips are kept at twice the photo's size */
 /* where each fingertip sits in each photo: index, middle, ring, little finger, thumb */
-const B={"b":[[1431,231,1546,392],[1276,138,1377,298],[1156,214,1258,371],[991,388,1086,526],[1641,659,1808,844]],"c":[[1575,376,1722,529],[1497,226,1645,392],[1372,240,1513,394],[1174,300,1277,434],[1547,781,1705,931]]};
+const B={"b":[[1426,230,1551,405],[1274,137,1382,309],[1150,213,1264,380],[990,386,1093,538],[1630,655,1810,854]],"c":[[1566,375,1727,541],[1489,224,1650,403],[1362,236,1518,405],[1169,298,1281,444],[1539,776,1708,938]]};
 const pics={},pic=u=>pics[u]??=(async()=>{const i=new Image;i.src=u;await i.decode();return i})();
 const tips=(id,v)=>pic(`press/${id}-${v}.webp`);export const load=id=>tips(id,'b');
 export default async cv=>{const g=cv.getContext('2d');await pic('press/photo-b.webp');let view='b',cur=null,old=null,t0=0,v0=-1e5,was=null,run=0;const got={};
